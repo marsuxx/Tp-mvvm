@@ -24,4 +24,5 @@
             <TableColumn fx:id="colDone"  text="Fait"  prefWidth="120" editable="true"/>
         </columns>
     </TableView>
+    <Label fx:id="lblPreview" style="-fx-font-style: italic;"/>
 </VBox>
